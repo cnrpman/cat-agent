@@ -1,0 +1,5 @@
+.omx/
+.env
+.env.*
+!.env.example
+/cat-agent
